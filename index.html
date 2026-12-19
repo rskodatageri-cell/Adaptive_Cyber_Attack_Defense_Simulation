@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Adaptive Cyber Attack and Defense Simulation System</title>
+  <style>
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Arial, sans-serif; background: #0b1220; color: #e8eefc; line-height: 1.6; }
+    header { padding: 54px 8%; background: linear-gradient(130deg,#102b46,#14213d 60%,#211d43); border-bottom: 1px solid #28405e; }
+    .tag { display: inline-block; padding: 5px 12px; border: 1px solid #4b86b8; border-radius: 20px; color: #a8d9ff; font-size: 13px; }
+    h1 { max-width: 900px; font-size: clamp(30px,5vw,48px); line-height: 1.15; margin: 18px 0; }
+    header p { max-width: 760px; color: #c5d3e7; font-size: 17px; }
+    main { width: min(1100px, 88%); margin: 34px auto 70px; }
+    .notice { background: #342b14; border: 1px solid #8b6b25; color: #ffe6a6; padding: 15px 18px; border-radius: 10px; margin-bottom: 28px; }
+    h2 { margin-top: 38px; color: #a9d7ff; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(230px,1fr)); gap: 16px; }
+    .card { background: #121e31; border: 1px solid #263d59; border-radius: 12px; padding: 19px; }
+    .card h3 { margin: 0 0 8px; color: #d7eaff; }
+    .card p { margin: 0; color: #b7c6da; }
+    .steps { padding-left: 22px; color: #c5d3e7; }
+    footer { border-top: 1px solid #263d59; padding: 22px 8%; color: #91a4bd; font-size: 13px; }
+    a { color: #8bcaff; }
+  </style>
+</head>
+<body>
+<header>
+  <span class="tag">PUBLIC PROJECT DEMO · READ-ONLY</span>
+  <h1>Adaptive Cyber Attack and Defense Simulation System</h1>
+  <p>A student cybersecurity project that brings together security assessment, defensive recommendations, learning from assessment history, and an introduction to post-quantum security concepts.</p>
+</header>
+<main>
+  <div class="notice">
+    <strong>Demo safety notice:</strong> This public page is for viewing project information only.
+    It does not scan websites, accept uploaded files, run attack tests, or show private assessment records.
+    Use the full project only in a controlled lab on systems you own or are authorized to test.
+  </div>
+
+  <h2>Project overview</h2>
+  <p>The project is designed to help a learner understand how a website security assessment can be performed and how defensive improvements can be tracked. The complete local version contains the operational testing features. This hosted version intentionally provides information only.</p>
+
+  <h2>Main modules</h2>
+  <section class="grid">
+    <article class="card"><h3>Target Discovery</h3><p>Helps identify services in an authorized lab environment in the local project.</p></article>
+    <article class="card"><h3>HTTP Security Assessment</h3><p>Checks selected HTTP security settings and reports observations in the local project.</p></article>
+    <article class="card"><h3>Adaptive Defense</h3><p>Organizes defensive recommendations based on assessment observations.</p></article>
+    <article class="card"><h3>Assessment Comparison</h3><p>Allows previous and newer assessments to be compared to track changes.</p></article>
+    <article class="card"><h3>AI Decision Support</h3><p>Uses project decision logic to help prioritize defensive actions. Optional learning components depend on local setup.</p></article>
+    <article class="card"><h3>Quantum Shield</h3><p>Introduces post-quantum cryptography readiness concepts and demonstration components.</p></article>
+  </section>
+
+  <h2>How the full local project is used</h2>
+  <ol class="steps">
+    <li>Start the project in a controlled local environment.</li>
+    <li>Choose a test target that you own or have permission to assess.</li>
+    <li>Run the supported assessment modules.</li>
+    <li>Review the observations and defensive recommendations.</li>
+    <li>Compare assessments to understand whether security settings have changed.</li>
+  </ol>
+
+  <h2>Technology</h2>
+  <div class="grid">
+    <article class="card"><h3>Python</h3><p>Core project programming language.</p></article>
+    <article class="card"><h3>Flask</h3><p>Web framework used for the dashboard.</p></article>
+    <article class="card"><h3>SQLite</h3><p>Local database used by the full project for assessment records.</p></article>
+  </div>
+</main>
+<footer>Academic demonstration project · Public read-only information page</footer>
+</body>
+</html>
