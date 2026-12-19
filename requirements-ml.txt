@@ -1,0 +1,3 @@
+# Optional experimental deep-learning module
+-r requirements.txt
+torch>=2.2

@@ -1,0 +1,26 @@
+FINAL PACKAGE STATUS
+- Preserved the uploaded Python project modules and SQLite assessment history.
+- Added a redesigned dark cyber dashboard with animated matrix background.
+- Added explicit comparison selection for two assessment IDs and stored comparison summaries.
+- Added defensive action tracking with Pending / In Progress / Completed states.
+- Added regression-aware prioritization (REGRESSED -> High).
+- Added 14-observation passive public website review for explicitly authorized public hosts (headers, HSTS, CORS, cookie flags and disclosure checks).
+- Public mode is single-request/read-only and blocks internal/reserved destinations.
+- Added non-destructive active lab validation limited to localhost/private/link-local targets.
+- Added optional PyTorch MLP trained only from real defense_learning records (minimum sample gate).
+- Added optional ML-KEM-768 and ML-DSA-65 PQC demonstration via pqcrypto.
+- Added separate optional requirements files, one-click optional dependency installer and complete setup/workflow documentation.
+- No automated exploit payloads, brute force, credential attacks or destructive actions are included.
+- Python syntax compilation and local module tests were performed in the build environment.
+- Live Windows browser testing and optional dependency installation must be confirmed on the user's machine.
+
+
+WEBSITE SOURCE-CODE LAB ADDITION
+- Added ZIP upload with file count, archive size, expanded size, traversal and symlink protections.
+- Added technology detection and conservative static source pattern checks.
+- Added direct dependency inventory from package.json and requirements.txt (inventory only; no CVE lookup).
+- Added downloadable JSON source scan report.
+- Added restricted Docker static preview for root index.html only; uploaded app code is not executed.
+- Added dashboard.py compatibility launcher so existing batch scripts and README command work.
+- Preserved the original SQLite database and created a pre-change backup in the delivered package.
+- Python syntax compilation and basic scanner/archive tests passed. Docker runtime must be tested on the user's machine.

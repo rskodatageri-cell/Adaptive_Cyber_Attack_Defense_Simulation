@@ -1,0 +1,5 @@
+{
+  "target_ip": "127.0.0.1",
+  "target_url": "http://127.0.0.1:3000/#/",
+  "allow_public": true
+}

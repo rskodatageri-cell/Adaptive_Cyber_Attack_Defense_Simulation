@@ -1,0 +1,40 @@
+ADAPTIVE CYBER ATTACK AND DEFENSE SIMULATION SYSTEM
+===================================================
+
+1. Extract this ZIP.
+2. Open the extracted project folder.
+3. Double-click setup_and_run.bat.
+4. Wait for Flask and Requests to install.
+5. Open http://127.0.0.1:5001 in your browser.\n6. To install optional PyTorch and PQC libraries, run install_optional_features.bat.
+
+For your existing Juice Shop lab:
+- Start Docker Desktop.
+- Run: docker start juice-shop
+- Target host/IP: 127.0.0.1
+- Target URL: http://127.0.0.1:3000
+
+For the Security Proxy:
+- Run security_proxy/proxy.py from PyCharm or your project virtual environment.
+- Target host/IP: 127.0.0.1
+- Target URL: http://127.0.0.1:3001
+
+For public educational websites:
+- Enter the public domain in Target host/IP.
+- Enter its full https:// URL.
+- Check the authorization confirmation.
+- Public mode is passive only. It does not exploit, crawl, scan ports or test logins.
+
+Optional:
+- Deep learning: install requirements-ml.txt
+- Post-quantum crypto demo: install requirements-pqc.txt
+
+Read README.md before using the assessment functions. Use only systems you own or have permission to test.
+
+
+NEW: WEBSITE SOURCE-CODE LAB
+1. Start the dashboard as usual.
+2. Upload a complete website ZIP in the Website Source-Code Lab panel.
+3. Review the source scan and download its JSON report.
+4. Static sites with root index.html can be previewed in a restricted Docker container.
+5. Stop the preview after testing.
+Note: framework app source is scanned but not executed in this first release.

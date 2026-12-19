@@ -1,0 +1,19 @@
+WEBSITE SOURCE-CODE LAB - QUICK GUIDE
+
+1. Start the Adaptive Cybersecurity dashboard using setup_and_run.bat or run_dashboard.bat.
+2. Open http://127.0.0.1:5001.
+3. In the Website Source-Code Lab section, upload a ZIP containing the full website folder.
+4. Review detected technologies, source findings, and declared dependencies.
+5. Download the source scan JSON report or CycloneDX dependency inventory (SBOM).
+6. For a static website only, make sure Docker Desktop is running and the ZIP has index.html at the project root.
+7. Click Launch isolated static preview. The dashboard automatically selects its local URL as the assessment target.
+8. Run HTTP security checks or the existing full assessment against that local preview.
+9. Click Stop preview after testing. The previous target configuration is restored.
+
+IMPORTANT LIMITATIONS
+- Initial preview support is static HTML/CSS/assets only.
+- Python, Flask, Node.js, PHP and other framework source is scanned and technology-detected, but not executed or launched in this release.
+- JavaScript, forms, external connections and embedded objects are disabled in the static preview by Content Security Policy.
+- Source findings are rule-based indicators and can include false positives or miss vulnerabilities.
+- The dependency inventory lists declared packages; it does not check CVEs or prove that dependencies are safe.
+- Use only websites and source code that you own or are authorized to test.

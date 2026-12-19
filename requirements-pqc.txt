@@ -1,0 +1,3 @@
+# Optional standards-based post-quantum cryptography demo
+-r requirements.txt
+pqcrypto>=0.3.4
